@@ -16,7 +16,5 @@ Dedicated to turning complex business logic into beautiful, high-performance web
 
 ### Let's Connect
 
-| | |
-| :--- | :--- |
-| **📧 Email:** | [marco.amilcari@gmail.com](mailto:marco.amilcari@gmail.com) |
-| **🔗 LinkedIn:** | [linkedin.com/in/marco-amilcari-826141144/](https://linkedin.com/in/marco-amilcari-826141144/) |
+**📧 Email:** [marco.amilcari@gmail.com](mailto:marco.amilcari@gmail.com)
+**🔗 LinkedIn:** [linkedin.com/in/marco-amilcari-826141144/](https://linkedin.com/in/marco-amilcari-826141144/)
