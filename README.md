@@ -1,20 +1,22 @@
 ## Marco Amilcari
 
-### 💻 Front-End Software Engineer | UI Specialist
+### 💻 Senior Software Engineer at Sysdig
 
-Dedicated to turning complex business logic into beautiful, high-performance web applications. I bring extensive experience solving challenging front-end problems across critical domains, ensuring maximum **scalability** and **stability** in every project.
+Working in frontend development since 2017. I build complex, data-intensive web applications and care about maintainable code, testing and accessibility.
 
 ---
 
-### What I Do
+### What I do
 
-* 🛠️ **Develop:** Crafting scalable user interfaces with modern frameworks.
-* ✅ **Test:** Ensuring quality through comprehensive **Unit** and **E2E** testing.
-* 🧑‍🏫 **Mentor:** Occasionally teaching professional courses covering **React**, **Angular**, and **JavaScript** fundamentals.
-* 🌐 **Accessibility:** Applying foundational knowledge in web accessibility for inclusive digital products.
+* 🛠️ **Build:** web applications in React, Angular and TypeScript, with Redux, RxJS and NgRx.
+* 🔌 **Integrate:** REST and GraphQL APIs.
+* ✅ **Test:** unit, integration and end-to-end tests.
+* ♿ **Accessibility:** design systems and accessible interfaces (WCAG).
+* 🤖 **AI:** AI-assisted development with Claude Code.
+* 🧑‍🏫 **Mentor:** I mentor students on their React and JavaScript projects.
+
 ---
 
-### Let's Connect
+### Let's connect
 
-**📧 Email:** [marco.amilcari@gmail.com](mailto:marco.amilcari@gmail.com)
-**🔗 LinkedIn:** [linkedin.com/in/marco-amilcari-826141144/](https://linkedin.com/in/marco-amilcari-826141144/)
+🔗 [LinkedIn](https://www.linkedin.com/in/marco-amilcari-826141144/)
